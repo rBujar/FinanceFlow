@@ -62,8 +62,7 @@
                 </div>
               </div>
             </div>
-            <div
-              class="build__bigCard border-none outline-none rounded-[40px] max-w-[395px] flex flex-col justify-center items-center overflow-hidden bg-primary-blue pt-11 px-9 gap-9 lg:max-w-[680px] lg:items-center">
+            <div class="build__bigCard border-none outline-none rounded-[40px] max-w-[395px] flex flex-col justify-center items-center overflow-hidden bg-primary-blue pt-11 px-9 gap-9 lg:max-w-[680px] lg:items-center">
               <div class="build__bigCardTitle self-start">
                 <h4 class="text-xl mb-5 "></h4>
                 <p class=""></p>
@@ -217,7 +216,7 @@
                 </div>
               </div>
             </div>
-            <div class="review__videoWrapper col-span-12 lg:col-span-5 lg:col-start-7 flex flex-cl justify-center items-center relative" data-aos="fade" data-aos-delay="200">
+            <div class="review__videoWrapper col-span-12 lg:col-span-5 lg:col-start-7 flex flex-col justify-center items-center relative" data-aos="fade" data-aos-delay="200">
               <button class="review__videoPlay absolute bg-secondary-grey transition-opacity duration-200 ease-in-out w-[100px] h-[100px] [&.active]:invisible [&.active]:-opacity-0"><i
                   class="icon-play text-2xl p-7 text-primary-white"></i></button>
               <video class="review__video rounded-[40px] h-100 max-w-100 block object-cover lg:max-w-[465px] xl:max-w-[645px]"
@@ -233,7 +232,7 @@
   <div class="article-bg bg-secondary-bg ">
     <section class="article container mx-auto px-4 text-primary-white py-12 lg:py-25 xl:py-30">
       <div class="grid grid-cols-12">
-        <div class="article__title col-span-10 lg:col-span-12 mb-6 flex lg:flex-row lg:justify-between mb-12" data-aos="fade" data-aos-delay="100">
+        <div class="article__title col-span-12 mb-6 lg:flex lg:flex-row lg:justify-between lg:mb-12" data-aos="fade" data-aos-delay="100">
           <h2 class="text-[28px]/[36px] lg:text-[42px]/[55px] mb-4"></h2>
           <p class="lg:text-lg lg:max-w-[340px] xl:max-w-[460px]"></p>
         </div>
