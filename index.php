@@ -327,8 +327,7 @@
               <img src="" alt="app-iphone" class="">
             </div>
           </div>
-          <div
-            class="app__item flex flex-col justify-center items-start bg-primary-darkBlue border-none outline-none rounded-[40px] px-8 pt-8 max-w-[395px] overflow-hidden max-h-[580px] lg:max-w-[450px] lg:max-h-[665px] xl:max-w-[520px] xl:max-h-[775px] 2xl:max-w-[565px]">
+          <div class="app__item flex flex-col justify-center items-start bg-primary-darkBlue border-none outline-none rounded-[40px] px-8 pt-8 max-w-[395px] overflow-hidden max-h-[580px] lg:max-w-[450px] lg:max-h-[665px] xl:max-w-[520px] xl:max-h-[775px] 2xl:max-w-[565px]">
             <div class="app__info mb-6">
               <h2 class="text-[28px]/[36px] xl:text-[42px]/[55px] mb-4"></h2>
               <p class="lg:text-lg"></p>
