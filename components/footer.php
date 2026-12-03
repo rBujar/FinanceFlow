@@ -15,7 +15,7 @@
                     Menu
                 </p>
 
-                <ul class="footer__list grid grid-cols-1 gap-6 sm:grid-cols-6 md:gap-4 lg:grid-cols-2 lg:grid-rows-3 lg:grid-flow-col [&>li]:opacity-80 [&>li]:transition-opacity [&>li:hover]:opacity-100 [&>li]:text-xs lg:[&>li]:text-sm">
+                <ul class="footer__list grid grid-cols-2 gap-4 sm:grid-cols-6 md:gap-4 lg:grid-cols-2 lg:grid-rows-3 lg:grid-flow-col [&>li]:opacity-80 [&>li]:transition-opacity [&>li:hover]:opacity-100 [&>li]:text-xs lg:[&>li]:text-sm">
                     <li class="footer__listItem">
                         <a href="../index.php">Home</a>
                     </li>
